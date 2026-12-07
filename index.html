@@ -74,7 +74,10 @@ nav button.active{border-color:#6da4f5;color:var(--text)}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 (() => {
-const CONFIG={https://ddcbyoeuhcuqymmqhvyo.supabase.co/rest/v1/:"YOUR_SUPABASE_URL",SUPABASE_PUBLISHABLE_KEY:"sb_publishable_Hq2JMefqh4Uk5L-_wo_wYg_mA3FZkNU"};
+const CONFIG={
+  SUPABASE_URL:"https://ddcbyoeuhcuqymmqhvyo.supabase.co",
+  SUPABASE_PUBLISHABLE_KEY:"sb_publishable_Hq2JMefqh4Uk5L-_wo_wYg_mA3FZkNU"
+};
 const $=id=>document.getElementById(id), times=[];
 for(let h=21;h<=26;h++)for(const m of [0,30])if(!(h===26&&m===30))times.push(String(h).padStart(2,'0')+':'+String(m).padStart(2,'0'));
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
